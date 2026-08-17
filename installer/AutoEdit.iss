@@ -5,7 +5,7 @@
 #define MyAppName "AutoEdit"
 #define MyAppVersion "1.0.0"
 #define MyAppPublisher "Rahul Gautam"
-#define MyAppURL "https://github.com/REPLACE_ME/AutoEdit"
+#define MyAppURL "https://github.com/shahbrothers1612-debug/AutoEdit"
 
 [Setup]
 SourceDir=..
